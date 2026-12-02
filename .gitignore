@@ -1,0 +1,83 @@
+
+# ==================================
+# GRACE-IDS - GIT IGNORE
+# ==================================
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==================================
+# DATASETS - DO NOT UPLOAD
+# ==================================
+
+dataset/
+datasets/
+
+# All CSV dataset files
+*.csv
+
+# Raw network capture files
+*.pcap
+*.pcapng
+
+# Dataset archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# ==================================
+# TRAINED MODELS - DO NOT UPLOAD
+# ==================================
+
+models/*
+!models/README.md
+
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.safetensors
+
+# ==================================
+# GENERATED OUTPUTS
+# ==================================
+
+*.log
+*.tmp
+*.bak
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# ==================================
+# EDITOR AND SYSTEM FILES
+# ==================================
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================================
+# SECRETS
+# ==================================
+
+.env
+.env.*
+!.env.example

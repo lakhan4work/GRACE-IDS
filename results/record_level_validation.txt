@@ -1,0 +1,27 @@
+GRACE-IDS FEATURE-LEVEL VALIDATION REPORT
+
+============================================================
+Thursday-WorkingHours.pcap_lycos.csv
+============================================================
+Original records: 361,527
+Labelled records: 112,481
+Features compared: 82
+Records absent from labelled output: 361,527
+Rows involved in duplicate groups: 0
+Excess duplicate occurrences: 0
+Expected count difference: 249,046
+RECONCILIATION: WARNING
+Sample saved: C:\Users\Asus\Desktop\GRACE-IDS\results\removed_record_samples\Thursday-WorkingHours.pcap_lycos_removed_samples.csv
+
+============================================================
+Friday-WorkingHours.pcap_lycos.csv
+============================================================
+Original records: 547,027
+Labelled records: 542,962
+Features compared: 82
+Records absent from labelled output: 547,027
+Rows involved in duplicate groups: 0
+Excess duplicate occurrences: 0
+Expected count difference: 4,065
+RECONCILIATION: WARNING
+Sample saved: C:\Users\Asus\Desktop\GRACE-IDS\results\removed_record_samples\Friday-WorkingHours.pcap_lycos_removed_samples.csv

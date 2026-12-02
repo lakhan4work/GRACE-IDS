@@ -1,0 +1,1001 @@
+
+=================================================================
+ORIGINAL INPUT CSV
+=================================================================
+
+FILE: Friday-WorkingHours.pcap_lycos.csv
+Rows: 547027
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+NeedLabel: 547027
+
+FILE: Monday-WorkingHours.pcap_lycos.csv
+Rows: 367181
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+NeedLabel: 367181
+
+FILE: Thursday-WorkingHours.pcap_lycos.csv
+Rows: 361527
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+NeedLabel: 361527
+
+FILE: Tuesday-WorkingHours.pcap_lycos.csv
+Rows: 319637
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+NeedLabel: 319637
+
+FILE: Wednesday-WorkingHours.pcap_lycos.csv
+Rows: 495237
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+NeedLabel: 495237
+
+=================================================================
+LABELLED OUTPUT CSV
+=================================================================
+
+FILE: Friday-WorkingHours.pcap_lycos.csv
+Rows: 542962
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+benign: 286438
+bot: 735
+portscan: 160106
+ddos: 95683
+
+FILE: Monday-WorkingHours.pcap_lycos.csv
+Rows: 367181
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+benign: 367181
+
+FILE: Thursday-WorkingHours.pcap_lycos.csv
+Rows: 112481
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+benign: 110448
+webattack_bruteforce: 1360
+webattack_xss: 661
+webattack_sql_injection: 12
+
+FILE: Tuesday-WorkingHours.pcap_lycos.csv
+Rows: 319637
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+benign: 312675
+ftp_patator: 4003
+ssh_patator: 2959
+
+FILE: Wednesday-WorkingHours.pcap_lycos.csv
+Rows: 495237
+Number of columns: 83
+
+COLUMNS:
+flow_id
+src_addr
+src_port
+dst_addr
+dst_port
+ip_prot
+timestamp
+flow_duration
+down_up_ratio
+pkt_len_max
+pkt_len_min
+pkt_len_mean
+pkt_len_var
+pkt_len_std
+bytes_per_s
+pkt_per_s
+fwd_pkt_per_s
+bwd_pkt_per_s
+fwd_pkt_cnt
+fwd_pkt_len_tot
+fwd_pkt_len_max
+fwd_pkt_len_min
+fwd_pkt_len_mean
+fwd_pkt_len_std
+fwd_pkt_hdr_len_tot
+fwd_pkt_hdr_len_min
+fwd_non_empty_pkt_cnt
+bwd_pkt_cnt
+bwd_pkt_len_tot
+bwd_pkt_len_max
+bwd_pkt_len_min
+bwd_pkt_len_mean
+bwd_pkt_len_std
+bwd_pkt_hdr_len_tot
+bwd_pkt_hdr_len_min
+bwd_non_empty_pkt_cnt
+iat_max
+iat_min
+iat_mean
+iat_std
+fwd_iat_tot
+fwd_iat_max
+fwd_iat_min
+fwd_iat_mean
+fwd_iat_std
+bwd_iat_tot
+bwd_iat_max
+bwd_iat_min
+bwd_iat_mean
+bwd_iat_std
+active_max
+active_min
+active_mean
+active_std
+idle_max
+idle_min
+idle_mean
+idle_std
+flag_SYN
+flag_fin
+flag_rst
+flag_ack
+flag_psh
+fwd_flag_psh
+bwd_flag_psh
+flag_urg
+fwd_flag_urg
+bwd_flag_urg
+flag_cwr
+flag_ece
+fwd_bulk_bytes_mean
+fwd_bulk_pkt_mean
+fwd_bulk_rate_mean
+bwd_bulk_bytes_mean
+bwd_bulk_pkt_mean
+bwd_bulk_rate_mean
+fwd_subflow_bytes_mean
+fwd_subflow_pkt_mean
+bwd_subflow_bytes_mean
+bwd_subflow_pkt_mean
+fwd_tcp_init_win_bytes
+bwd_tcp_init_win_bytes
+label
+
+MISSING VALUES:
+No missing values found.
+
+INFINITE VALUES:
+No infinite values found.
+
+LABEL DISTRIBUTION:
+benign: 318933
+dos_slowloris: 5674
+dos_slowhttptest: 4866
+dos_hulk: 158988
+dos_goldeneye: 6765
+heartbleed: 11

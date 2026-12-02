@@ -1,0 +1,35 @@
+GRACE-IDS DATASET COMBINATION REPORT
+==================================================
+
+DAILY RECORD COUNTS
+Monday: 367,181
+Tuesday: 319,637
+Wednesday: 495,237
+Thursday: 112,481
+Friday: 542,962
+
+Expected total: 1,837,498
+Actual total: 1,837,498
+
+CLASS DISTRIBUTION
+benign: 1,395,675
+bot: 735
+ddos: 95,683
+dos_goldeneye: 6,765
+dos_hulk: 158,988
+dos_slowhttptest: 4,866
+dos_slowloris: 5,674
+ftp_patator: 4,003
+heartbleed: 11
+portscan: 160,106
+ssh_patator: 2,959
+webattack_bruteforce: 1,360
+webattack_sql_injection: 12
+webattack_xss: 661
+
+COLUMN INFORMATION
+Original columns: 83
+Final columns: 84
+
+RECORD COUNT VERIFICATION
+Status: PASSED

@@ -1,0 +1,121 @@
+
+FILE: Monday-WorkingHours.pcap_lycos.csv
+-------------------------------------------------------
+Original rows: 367181
+Labelled rows: 367181
+Removed flow occurrences: 0
+Unexpected labelled occurrences: 0
+Original duplicate flow-ID occurrences: 118934
+Labelled duplicate flow-ID occurrences: 118934
+
+Original labels:
+NeedLabel: 367181
+
+Final labels:
+benign: 367181
+
+Sample removed flow IDs:
+None
+
+FILE: Tuesday-WorkingHours.pcap_lycos.csv
+-------------------------------------------------------
+Original rows: 319637
+Labelled rows: 319637
+Removed flow occurrences: 0
+Unexpected labelled occurrences: 0
+Original duplicate flow-ID occurrences: 108034
+Labelled duplicate flow-ID occurrences: 108034
+
+Original labels:
+NeedLabel: 319637
+
+Final labels:
+benign: 312675
+ftp_patator: 4003
+ssh_patator: 2959
+
+Sample removed flow IDs:
+None
+
+FILE: Wednesday-WorkingHours.pcap_lycos.csv
+-------------------------------------------------------
+Original rows: 495237
+Labelled rows: 495237
+Removed flow occurrences: 0
+Unexpected labelled occurrences: 0
+Original duplicate flow-ID occurrences: 268460
+Labelled duplicate flow-ID occurrences: 268460
+
+Original labels:
+NeedLabel: 495237
+
+Final labels:
+benign: 318933
+dos_slowloris: 5674
+dos_slowhttptest: 4866
+dos_hulk: 158988
+dos_goldeneye: 6765
+heartbleed: 11
+
+Sample removed flow IDs:
+None
+
+FILE: Thursday-WorkingHours.pcap_lycos.csv
+-------------------------------------------------------
+Original rows: 361527
+Labelled rows: 112481
+Removed flow occurrences: 249046
+Unexpected labelled occurrences: 0
+Original duplicate flow-ID occurrences: 103020
+Labelled duplicate flow-ID occurrences: 31704
+
+Original labels:
+NeedLabel: 361527
+
+Final labels:
+benign: 110448
+webattack_bruteforce: 1360
+webattack_xss: 661
+webattack_sql_injection: 12
+
+Sample removed flow IDs:
+192.168.10.8-192.168.10.3-49160-88-6
+192.168.10.8-192.168.10.3-49161-88-6
+192.168.10.8-192.168.10.3-49165-88-6
+192.168.10.8-192.168.10.3-49166-88-6
+192.168.10.8-192.168.10.3-49169-88-6
+192.168.10.8-192.168.10.3-49170-88-6
+192.168.10.8-192.168.10.3-49171-88-6
+192.168.10.8-192.168.10.3-49174-88-6
+192.168.10.8-192.168.10.3-49175-88-6
+192.168.10.8-192.168.10.3-49168-389-6
+
+FILE: Friday-WorkingHours.pcap_lycos.csv
+-------------------------------------------------------
+Original rows: 547027
+Labelled rows: 542962
+Removed flow occurrences: 4065
+Unexpected labelled occurrences: 0
+Original duplicate flow-ID occurrences: 150024
+Labelled duplicate flow-ID occurrences: 147413
+
+Original labels:
+NeedLabel: 547027
+
+Final labels:
+benign: 286438
+bot: 735
+portscan: 160106
+ddos: 95683
+
+Sample removed flow IDs:
+192.168.10.12-52.6.13.28-42544-8080-6
+192.168.10.5-205.174.165.73-53709-8080-6
+192.168.10.5-205.174.165.73-53710-8080-6
+192.168.10.5-205.174.165.73-53885-8080-6
+192.168.10.5-205.174.165.73-53888-8080-6
+192.168.10.5-205.174.165.73-53892-8080-6
+192.168.10.5-205.174.165.73-53896-8080-6
+192.168.10.5-205.174.165.73-53899-8080-6
+192.168.10.15-205.174.165.73-53109-8080-6
+192.168.10.8-205.174.165.73-3067-8080-6

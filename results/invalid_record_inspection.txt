@@ -1,0 +1,211 @@
+
+=================================================================
+Friday-WorkingHours.pcap_lycos.csv
+=================================================================
+
+iat_min — Negative values: 441 records
+label
+benign    395
+ddos       46
+
+Sample records:
+ label        timestamp  flow_duration  iat_min
+benign 1499428959498517      116324667     -1.0
+benign 1499428960891298       62871321     -1.0
+benign 1499429007043206       90211335     -1.0
+benign 1499429131095122       63013414     -1.0
+benign 1499429150208884      116612666    -13.0
+
+fwd_tcp_init_win_bytes — Values equal to -1: 189,123 records
+label
+benign    189123
+
+Sample records:
+ label        timestamp  flow_duration  fwd_tcp_init_win_bytes
+benign 1499428834843793          54760                      -1
+benign 1499428834845380         100126                      -1
+benign 1499428835164943       93069427                      -1
+benign 1499428835215632            245                      -1
+benign 1499428835215812            225                      -1
+
+bwd_tcp_init_win_bytes — Values equal to -1: 190,908 records
+label
+benign      189950
+portscan       958
+
+Sample records:
+ label        timestamp  flow_duration  bwd_tcp_init_win_bytes
+benign 1499428834843793          54760                      -1
+benign 1499428834845380         100126                      -1
+benign 1499428835164943       93069427                      -1
+benign 1499428835215632            245                      -1
+benign 1499428835215812            225                      -1
+
+=================================================================
+Monday-WorkingHours.pcap_lycos.csv
+=================================================================
+
+iat_min — Negative values: 467 records
+label
+benign    467
+
+Sample records:
+ label        timestamp  flow_duration  iat_min
+benign 1499083071913896           1175     -1.0
+benign 1499083310119401       62101008     -1.0
+benign 1499083588944565      115690434     -1.0
+benign 1499083608177714       64046294     -1.0
+benign 1499083610709990      115934736     -1.0
+
+fwd_tcp_init_win_bytes — Values equal to -1: 222,945 records
+label
+benign    222945
+
+Sample records:
+ label        timestamp  flow_duration  fwd_tcp_init_win_bytes
+benign 1499082997567312          84524                      -1
+benign 1499082997568863          98644                      -1
+benign 1499082997897192       83068408                      -1
+benign 1499082997908429            292                      -1
+benign 1499082997908639            293                      -1
+
+bwd_tcp_init_win_bytes — Values equal to -1: 224,353 records
+label
+benign    224353
+
+Sample records:
+ label        timestamp  flow_duration  bwd_tcp_init_win_bytes
+benign 1499082997567312          84524                      -1
+benign 1499082997568863          98644                      -1
+benign 1499082997897192       83068408                      -1
+benign 1499082997908429            292                      -1
+benign 1499082997908639            293                      -1
+
+=================================================================
+Thursday-WorkingHours.pcap_lycos.csv
+=================================================================
+
+iat_min — Negative values: 224 records
+label
+benign    224
+
+Sample records:
+ label        timestamp  flow_duration  iat_min
+benign 1499342647423521       30440731     -1.0
+benign 1499342676427261         128225     -1.0
+benign 1499342738739328       86894331     -1.0
+benign 1499342771428403       69898935     -1.0
+benign 1499342809417308      117460888     -1.0
+
+fwd_tcp_init_win_bytes — Values equal to -1: 72,975 records
+label
+benign    72975
+
+Sample records:
+ label        timestamp  flow_duration  fwd_tcp_init_win_bytes
+benign 1499342357298882            269                      -1
+benign 1499342395411737          30352                      -1
+benign 1499342436333615       89501767                      -1
+benign 1499342437858639          23978                      -1
+benign 1499342437858884          23527                      -1
+
+bwd_tcp_init_win_bytes — Values equal to -1: 73,354 records
+label
+benign    73354
+
+Sample records:
+ label        timestamp  flow_duration  bwd_tcp_init_win_bytes
+benign 1499342357298882            269                      -1
+benign 1499342395411737          30352                      -1
+benign 1499342436333615       89501767                      -1
+benign 1499342437858639          23978                      -1
+benign 1499342437858884          23527                      -1
+
+=================================================================
+Tuesday-WorkingHours.pcap_lycos.csv
+=================================================================
+
+iat_min — Negative values: 465 records
+label
+benign         460
+ftp_patator      3
+ssh_patator      2
+
+Sample records:
+ label        timestamp  flow_duration  iat_min
+benign 1499169596262032      118271265     -1.0
+benign 1499169704892247       79224623     -1.0
+benign 1499169705551505       42172995     -1.0
+benign 1499169710864742      117549631     -1.0
+benign 1499169903247023      115941880     -1.0
+
+fwd_tcp_init_win_bytes — Values equal to -1: 199,643 records
+label
+benign    199643
+
+Sample records:
+ label        timestamp  flow_duration  fwd_tcp_init_win_bytes
+benign 1499169250020688            225                      -1
+benign 1499169250646737            140                      -1
+benign 1499169251903421            273                      -1
+benign 1499169251903975            198                      -1
+benign 1499169252228797         122115                      -1
+
+bwd_tcp_init_win_bytes — Values equal to -1: 200,950 records
+label
+benign    200950
+
+Sample records:
+ label        timestamp  flow_duration  bwd_tcp_init_win_bytes
+benign 1499169250020688            225                      -1
+benign 1499169250646737            140                      -1
+benign 1499169251903421            273                      -1
+benign 1499169251903975            198                      -1
+benign 1499169252228797         122115                      -1
+
+=================================================================
+Wednesday-WorkingHours.pcap_lycos.csv
+=================================================================
+
+iat_min — Negative values: 673 records
+label
+benign           514
+dos_goldeneye      4
+dos_hulk         151
+heartbleed         4
+
+Sample records:
+ label        timestamp  flow_duration  iat_min
+benign 1499254964698078       82398984     -1.0
+benign 1499255075892616       38853980     -1.0
+benign 1499255117275689      119843186     -1.0
+benign 1499255237396460      119999933    -11.0
+benign 1499255241722640      117107216     -1.0
+
+fwd_tcp_init_win_bytes — Values equal to -1: 202,997 records
+label
+benign    202997
+
+Sample records:
+ label        timestamp  flow_duration  fwd_tcp_init_win_bytes
+benign 1499254962084372             15                      -1
+benign 1499254962282021       86799103                      -1
+benign 1499254962389541       56005079                      -1
+benign 1499254962469530              0                      -1
+benign 1499254962733909            224                      -1
+
+bwd_tcp_init_win_bytes — Values equal to -1: 208,515 records
+label
+benign              203895
+dos_goldeneye            2
+dos_hulk               158
+dos_slowhttptest      2804
+dos_slowloris         1656
+
+Sample records:
+ label        timestamp  flow_duration  bwd_tcp_init_win_bytes
+benign 1499254962084372             15                      -1
+benign 1499254962282021       86799103                      -1
+benign 1499254962389541       56005079                      -1
+benign 1499254962469530              0                      -1
+benign 1499254962733909            224                      -1

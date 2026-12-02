@@ -1,0 +1,50 @@
+
+============================================================
+Friday-WorkingHours.pcap_lycos.csv
+============================================================
+iat_min: Negative=441, Minus one=417, Minimum=-13.0
+fwd_tcp_init_win_bytes: Negative=189123, Minus one=189123, Minimum=-1
+bwd_tcp_init_win_bytes: Negative=190908, Minus one=190908, Minimum=-1
+flow_id: Unique values = 395,549
+src_addr: Unique values = 31
+dst_addr: Unique values = 8,319
+
+============================================================
+Monday-WorkingHours.pcap_lycos.csv
+============================================================
+iat_min: Negative=467, Minus one=444, Minimum=-14.0
+fwd_tcp_init_win_bytes: Negative=222945, Minus one=222945, Minimum=-1
+bwd_tcp_init_win_bytes: Negative=224353, Minus one=224353, Minimum=-1
+flow_id: Unique values = 248,247
+src_addr: Unique values = 198
+dst_addr: Unique values = 9,695
+
+============================================================
+Thursday-WorkingHours.pcap_lycos.csv
+============================================================
+iat_min: Negative=224, Minus one=211, Minimum=-12.0
+fwd_tcp_init_win_bytes: Negative=72975, Minus one=72975, Minimum=-1
+bwd_tcp_init_win_bytes: Negative=73354, Minus one=73354, Minimum=-1
+flow_id: Unique values = 80,777
+src_addr: Unique values = 21
+dst_addr: Unique values = 4,847
+
+============================================================
+Tuesday-WorkingHours.pcap_lycos.csv
+============================================================
+iat_min: Negative=465, Minus one=449, Minimum=-13.0
+fwd_tcp_init_win_bytes: Negative=199643, Minus one=199643, Minimum=-1
+bwd_tcp_init_win_bytes: Negative=200950, Minus one=200950, Minimum=-1
+flow_id: Unique values = 211,603
+src_addr: Unique values = 98
+dst_addr: Unique values = 8,485
+
+============================================================
+Wednesday-WorkingHours.pcap_lycos.csv
+============================================================
+iat_min: Negative=673, Minus one=633, Minimum=-14.0
+fwd_tcp_init_win_bytes: Negative=202997, Minus one=202997, Minimum=-1
+bwd_tcp_init_win_bytes: Negative=208515, Minus one=208515, Minimum=-1
+flow_id: Unique values = 226,777
+src_addr: Unique values = 32
+dst_addr: Unique values = 9,007
